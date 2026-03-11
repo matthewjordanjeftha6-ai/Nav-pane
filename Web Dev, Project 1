@@ -1,0 +1,32 @@
+# Glass Navigation Bar
+
+A premium glass-effect navigation bar built with HTML, CSS, and JavaScript. Features a frosted glass appearance, smooth animations, and responsive design that works on all devices.
+
+## Features
+
+- Glassmorphism design with backdrop blur
+- Responsive layout with mobile hamburger menu
+- Smooth hover animations
+- Fixed navigation bar
+- Easy to customize
+
+## Usage
+
+1. Clone or download this repository
+2. Open `index.html` in your browser
+3. Customize the styles in `style.css` and content in `index.html`
+
+## Files
+
+- `index.html` - Main HTML structure
+- `style.css` - Styling for the navigation bar and content
+
+## Customization
+
+- Change the logo text and link in `index.html`
+- Modify colors, fonts, and effects in `style.css`
+- Add your own navigation links
+
+## License
+
+Feel free to use this code for your projects!
